@@ -1,0 +1,1 @@
+Using Google Lens, a post from X should appear that has the same fence as the one shown in the image. The post contains the name of the city in which this was taken, Seville.

@@ -1,0 +1,23 @@
+name: I'm Blue 3
+author: Emma
+category: OSINT
+description: |-
+
+  I posted some images of my favorite blue things! Any flags you can find there?
+
+  Flag format\: fallctf{3-rest-of-flag}
+
+  **author**: Emma
+value: 500
+type: dynamic
+tags: 
+  - beginner
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{3-these-don't-seem-blue-to-me}
+hints:
+  - What kind of text information might someone want to share related to their Bluesky image?
+  - Most social media sites have a feature for captioning social media posts. Where might the flag be?

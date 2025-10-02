@@ -1,0 +1,1 @@
+This one requires some knowledge of the city we're in, so reverse image searching should eventually yield that we are in Milan, Italy. Looking at possible stations on a map would eventually lead you to find that this is the M2 Line. From there, sleuthing around Google Street View should allow you to find this particular stop, Crescenzago.

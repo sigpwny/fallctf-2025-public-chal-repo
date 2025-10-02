@@ -1,0 +1,31 @@
+name: Champaign Problems 5
+author: Emma
+category: OSINT
+description: |-
+
+  Which building is connected to this interesting entrance?
+
+  Flag format\: fallctf{Building} (if the building name is more than one word, use spaces between each word)
+
+  Example\: fallctf{State Farm Center}
+
+  **author**: Emma
+value: 500
+type: dynamic
+tags: 
+  - easy
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{Large Animal Clinic}
+  - fallctf{Large animal clinic}
+  - fallctf{large animal clinic}
+  - fallctf{Veterinary Teaching Hospital}
+  - fallctf{Veterinary teaching hospital}
+  - fallctf{veterinary teaching hospital}
+files:
+  - Large.png
+hints:
+  - This is a place you might want to bring your sick horse or cattle

@@ -1,0 +1,23 @@
+name: "Mongolian DB"
+author: Cameron
+category: Web
+description: |-
+  Even after leaving America it looks like my airport security is still getting hacked.
+  
+
+  https://mongolian-db.chal.fallctf.com
+
+  **author**: Cameron
+value: 500
+type: dynamic
+tags:
+  - hard
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{i_thought_no_sql_meant_no_sql_injection}
+files:
+  - challenge/server.js
+  - challenge/init.js

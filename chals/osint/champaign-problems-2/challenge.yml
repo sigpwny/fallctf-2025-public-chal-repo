@@ -1,0 +1,34 @@
+name: Champaign Problems 2
+author: Emma
+category: OSINT
+description: |-
+
+  Next on our tour, look at this setup! What building might need all these antennas and satellite dishes?
+  
+  Flag format\: fallctf{Building} (if the building name is more than one word, use spaces between each word)
+
+  Example\: fallctf{State Farm Center}
+
+  **author**: Emma
+value: 500
+type: dynamic
+tags: 
+  - beginner
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{Campbell Hall for Public Telecommunications}
+  - fallctf{Campbell hall for public telecommunications}
+  - fallctf{campbell hall for public telecommunications}
+  - fallctf{Campbell Hall for Public Telecommunication}
+  - fallctf{Campbell hall for public telecommunication}
+  - fallctf{campbell hall for public telecommunication}
+  - fallctf{Campbell Hall}
+  - fallctf{Campbell hall}
+  - fallctf{campbell hall}
+files:
+  - Dish.png
+hints:
+  - You might have listened to their work in the car if you're tuned to the right station

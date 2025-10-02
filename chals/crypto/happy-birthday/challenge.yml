@@ -1,0 +1,32 @@
+name: "Happy Birthday"
+author: Jake
+category: Crypto
+description: |-
+  It's Akhil's birthday so you should send him a birthday card. The only problem is you hate him.
+
+  It turns out he has a lot of enemies, though, so he has his friend look over the birthday cards before showing them to Akhil.
+
+  You have the chance to swap out the birthday card to send him a nasty surprise. The wrinkle? His friend checks the hash to make sure they match. Luckily, his friend is not very attentive and will only look at the last 12 hex digits to make sure they match.
+
+  In particular, you will be asked to provide two messages:
+  - One starts with a friendly message "Happy Birthday, Akhil!"
+  - Another one is of another nature and starts with "I hate you, Akhil!"
+
+
+  `nc chal.fallctf.com 7000`
+
+  **author**: Jake
+value: 500
+type: dynamic
+tags: 
+  - medium
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{h4ppy_b1rthday_akh1l_jk_lol}
+files:
+  - verify.py
+hints:
+  - This whole thing seems rather _paradoxical_.

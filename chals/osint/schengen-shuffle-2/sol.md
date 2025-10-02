@@ -1,0 +1,1 @@
+Start by noticing the billboard to the right of the sign to find the city in which this Burger King is located. Reverse image searching and scanning the city of Chaumont on Google Maps should allow you to find this exact location.

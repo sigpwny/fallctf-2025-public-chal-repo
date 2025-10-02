@@ -1,0 +1,24 @@
+name: "NSA Pipeline"
+author: J_Squared
+category: Rev
+description: |-
+  You're starting your internship at the NSA, and your first project is to decompile some nation-state malware!
+  However, you need to set up your laptop correctly so all your themes match. 
+
+  Install Ghidra and find all the default installed themes. Note the names of the first 2 themes, omit the 
+  word "Theme", and submit the flag as fallctf{theme1_theme2}. 
+
+  For example, if the 2 themes were "Solana Dark Theme" and "Catpuccin Theme",
+  the flag would be fallctf{Solana_Dark_Catpuccin}.
+
+  **author**: J_Squared
+value: 500
+type: dynamic
+tags:
+  - easy
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{Flat_Dark_Flat_Light}

@@ -1,0 +1,26 @@
+name: "Inspect Away 6"
+author: Cameron
+category: Web
+description: |-
+  In the past we used to have people publishing /robots.txt because they didn't want bots to interact with their site. Nowadays people do the exact opposite.
+
+  This is a challenge suite containing 10 challenges. 
+  
+  The flag for "Inspect Away 1" will start with `fallctf{1` and so on.
+
+
+  https://inspect-away.chal.fallctf.com
+
+  **author**: Cameron
+value: 500
+type: dynamic
+tags:
+  - medium
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{6_we_are_early_adopters}
+hints:
+  - What file do some websites publish to help LLMs?

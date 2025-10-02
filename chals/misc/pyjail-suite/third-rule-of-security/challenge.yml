@@ -1,0 +1,26 @@
+name: "Third Rule of Security"
+author: Cameron
+category: Misc
+description: |-
+  You beat me so I'm throwing in the towel, no more code!
+
+  This is a challenge suite with the other "nth Rule of Security" challenges. I highly recommend solving them in order.
+
+
+  `nc chal.fallctf.com 8002`
+
+  **author**: Cameron
+value: 500
+type: dynamic
+tags:
+  - hard
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{even_with_nothing_python_is_there_for_you}
+files:
+  - chal.py
+hints:
+  - No hints, good luck!

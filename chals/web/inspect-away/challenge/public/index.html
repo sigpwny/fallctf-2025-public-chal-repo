@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        :root{ --brand:#41aaff; --bg:#f8fbff; --muted:#6b7280; }
+        .flag-tile { border:1px solid rgba(0,0,0,0.06); background: white; }
+    </style>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <script src="index.js"></script>
+    <script src="events.js"></script>
+    <link rel="stylesheet" href="index.css">
+    <title>Inspect Awayyyyyyyyyyyyyyyyyyyyy fallctf{2_nice_eye_for_detail}</title>
+</head>
+<body>
+    <main class="min-h-screen bg-[color:var(--bg)] p-6 text-gray-800 flex items-center justify-center">
+        <div class="w-full max-w-3xl">
+            <header class="mb-6">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-sm bg-[color:var(--brand)] flex items-center justify-center text-white font-semibold">FS</div>
+                    <div>
+                        <h1 class="text-2xl font-medium">Flag Store</h1>
+                        <p class="text-sm text-[color:var(--muted)]">We sell flags here <span class="text-[4px]">Here's a flag: fallctf{1_your_first_step}</span></p>
+                    </div>
+                </div>
+            </header>
+
+            <section class="mb-8">
+                <h2 class="text-lg font-semibold mb-3">Featured Flags</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <article class="flag-tile p-4 flex items-center gap-4">
+                        <div class="w-20 h-12 bg-[color:var(--brand)] border border-black/5"></div>
+                        <div>
+                            <div class="font-medium">Classic Stripe</div>
+                            <div class="text-sm text-[color:var(--muted)]">Durable cotton, 3x5 ft</div>
+                        </div>
+                        <div class="ml-auto text-right">
+                            <div class="font-semibold">$12</div>
+                            <div class="text-sm text-[color:var(--muted)]">in stock</div>
+                        </div>
+                    </article>
+
+                    <article class="flag-tile p-4 flex items-center gap-4">
+                        <div class="w-20 h-12 bg-white border border-[color:var(--brand)]"></div>
+                        <div>
+                            <div class="font-medium">Plain Field</div>
+                            <div class="text-sm text-[color:var(--muted)]">Lightweight polyester, 2x3 ft</div>
+                        </div>
+                        <div class="ml-auto text-right">
+                            <div class="font-semibold">$9</div>
+                            <div class="text-sm text-[color:var(--muted)]">limited</div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="text-lg font-semibold mb-3">All Items</h2>
+                <ul class="space-y-3">
+                    <li class="flag-tile p-3 flex items-center gap-3">
+                        <div class="w-12 h-8 bg-[color:var(--brand)]"></div>
+                        <div class="flex-1">
+                            <div class="font-medium">Striped Banner</div>
+                            <div class="text-sm text-[color:var(--muted)]">Machine-stitched edges</div>
+                        </div>
+                        <div class="font-semibold">$11</div>
+                    </li>
+
+                    <li class="flag-tile p-3 flex items-center gap-3">
+                        <div class="w-12 h-8 bg-white border border-[color:var(--brand)]"></div>
+                        <div class="flex-1">
+                            <div class="font-medium">Solid Panel</div>
+                            <div class="text-sm text-[color:var(--muted)]">Indoor use</div>
+                        </div>
+                        <div class="font-semibold">$8</div>
+                    </li>
+
+                    <li class="flag-tile p-3 flex items-center gap-3">
+                        <div class="w-12 h-8 bg-[color:var(--brand)]/70"></div>
+                        <div class="flex-1">
+                            <div class="font-medium">Mini Emblem</div>
+                            <div class="text-sm text-[color:var(--muted)]">Keychain size</div>
+                        </div>
+                        <div class="font-semibold">$4</div>
+                    </li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <script>
+        console.log(flag());
+    </script>
+</body>
+</html>

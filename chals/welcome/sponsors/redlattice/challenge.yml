@@ -1,0 +1,10 @@
+name: REDLattice
+author: SIGPwny
+category: Welcome
+description: |-
+  Come speak with REDLattice representatives to learn about career opportunities and receive a special challenge flag!
+value: 300
+tags:
+  - easy
+flags:
+  - fallctf{trailblazers}

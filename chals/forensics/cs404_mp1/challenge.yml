@@ -1,0 +1,22 @@
+name: "CS404 MP1"
+author: Cygnus
+category: Forensics
+description: |-
+  
+  Why MP1 is internal version? Wrong file uploaded?
+
+  [CS404 FA25 release](https://github.com/sigpwny/fa25_cs404_.release)
+  
+  **author**: Eritque Arcus
+value: 500
+type: dynamic
+tags: 
+  - easy
+extra:
+  initial: 500
+  decay: 150
+  minimum: 100
+flags:
+  - fallctf{I_swear_1t_deleted!}
+files:
+hints:

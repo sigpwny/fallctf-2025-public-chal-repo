@@ -1,0 +1,25 @@
+name: I'm Blue 4
+author: Emma
+category: OSINT
+description: |-
+
+  I decided to make another account for the user, see if you can find it and its flag!
+  
+  Flag format\: fallctf{4-rest-of-flag}
+
+  **author**: Emma
+value: 500
+type: dynamic
+tags: 
+  - easy
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{4-I-wanna-go-viral}
+hints:
+  - Often, people use the same username for more than one profile
+  - The tool [Sherlock](https://github.com/sherlock-project/sherlock) can be used to quickly search for accounts using the same username and then narrow it down from there
+  - The flag will be quick to access on the profile once you find it
+  

@@ -1,0 +1,25 @@
+name: "Instructions Sold Separately"
+author: J_Squared
+category: Rev
+description: |-
+  I ordered 250 Kullarna's from IKEA (https://www.ikea.com/nl/en/p/kullarna-toilet-seat-white-60279508/) as an investment, but the new
+  system to register my warranty online involves the string that will satisfy the checkWarranty() function on the attached .js file.
+
+  Submit that string to this challenge.
+
+  **author**: J_Squared
+value: 500
+type: dynamic
+tags:
+  - easy
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{jav4scr1pt_1s_th3_p3ak_0f_c0d1ng_l4ngu4ag3s}
+files:
+  - chal.js
+hints:
+  - You can use an online JavaScript compiler like https://www.programiz.com/javascript/online-compiler/ to test if your flag is correct.
+  - Try isolating each separate section and decoding them individually.

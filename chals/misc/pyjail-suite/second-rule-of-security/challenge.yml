@@ -1,0 +1,26 @@
+name: "Second Rule of Security"
+author: Cameron
+category: Misc
+description: |-
+  Ok you managed to hack me last time, but now I'm back and stronger.
+
+  This is a challenge suite with the other "nth Rule of Security" challenges. I highly recommend solving them in order.
+
+
+  `nc chal.fallctf.com 8001`
+
+  **author**: Cameron
+value: 500
+type: dynamic
+tags:
+  - medium
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{i_gazed_into_the_python_abyss_and_it_gazed_back}
+files:
+  - chal.py
+hints:
+  - Is there any other way to build up strings without quotes?

@@ -1,0 +1,24 @@
+name: Schengen Shuffle I
+author: Safwan
+category: OSINT
+description: |-
+  I found this cool tree on my trip to Europe, but I forgot where it was located. Could you remind me what city this was in? 
+  
+  Flag format\: fallctf{City}
+
+  **author**: Safwan
+value: 500
+type: dynamic
+tags: 
+  - beginner
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{Seville}
+  - fallctf{seville}
+files:
+  - tree.jpg
+hints:
+  - Reverse-image search is your friend.

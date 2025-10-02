@@ -1,0 +1,28 @@
+name: Find the Paper
+author: Nikhil
+category: Crypto
+description: |-
+  I took some text from a paper and replaced every letter by another random letter (case insensitive, spaces and punctuation are unchanged). 
+  Can you find the title of the paper? 
+
+  The flag format is fallctf{title of paper in lowercase, separated by underscores}. For instance, if the paper was "Attention is all you Need", 
+  the flag would be fallctf{attention_is_all_you_need}. 
+
+  **author**: Nikhil
+value: 500
+type: dynamic
+tags: 
+  - beginner
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{reflections_on_trusting_trust}
+  - fallctf{Reflections on Trusting Trust}
+  - fallctf{reflections on trusting trust}
+  - Reflections on Trusting Trust
+files:
+  - text.txt
+hints:
+  - This kind of encryption is called a "substitution cipher". Is such a cipher usually secure?

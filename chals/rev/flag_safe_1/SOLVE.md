@@ -1,0 +1,1 @@
+This is a basic xor flag checker. The input gets xored with 2 different data arrays, then checked with another data array. Xoring the 3 arrays should give the flag.

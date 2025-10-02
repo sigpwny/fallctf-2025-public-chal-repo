@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Hunnu Skyways</title>
+  </head>
+  <body>
+    <div
+      class="min-h-screen bg-gray-200 flex items-center justify-center p-4 font-mono"
+      style="
+        background-image: linear-gradient(45deg, #f0f0f0 25%, transparent 25%),
+          linear-gradient(-45deg, #f0f0f0 25%, transparent 25%),
+          linear-gradient(45deg, transparent 75%, #f0f0f0 75%),
+          linear-gradient(-45deg, transparent 75%, #f0f0f0 75%);
+        background-size: 2px 2px;
+        background-position: 0 0, 0 1px, 1px -1px, -1px 0px;
+      "
+    >
+      <div class="w-full max-w-lg">
+        <div
+          class="bg-gray-300 p-4 rounded-lg shadow-xl border-4 border-gray-400"
+          style="
+            box-shadow: inset -2px -2px 4px rgba(0, 0, 0, 0.3),
+              inset 2px 2px 4px rgba(255, 255, 255, 0.8);
+          "
+        >
+          <div
+            class="bg-blue-100 border-2 border-gray-500 p-1 relative"
+            style="
+              background: linear-gradient(
+                135deg,
+                #e0f2fe 0%,
+                #b3e5fc 50%,
+                #81d4fa 100%
+              );
+              box-shadow: inset 2px 2px 6px rgba(0, 0, 0, 0.2);
+            "
+          >
+            <div
+              class="absolute inset-0 pointer-events-none opacity-20"
+              style="
+                background: repeating-linear-gradient(
+                  0deg,
+                  transparent,
+                  transparent 2px,
+                  rgba(0, 0, 0, 0.1) 2px,
+                  rgba(0, 0, 0, 0.1) 4px
+                );
+              "
+            ></div>
+            <form
+              class="relative bg-blue-50 p-6 border border-blue-200"
+              style="
+                background: linear-gradient(
+                  to bottom,
+                  #f0f8ff 0%,
+                  #e6f3ff 100%
+                );
+              "
+            >
+              <div
+                class="text-center mb-6 border-b-2 border-blue-300 pb-4"
+                style="border-style: dotted"
+              >
+                <div class="text-blue-800 text-xl font-bold tracking-wider">
+                  HUNNU SKYWAYS
+                </div>
+                <div class="text-blue-600 text-sm mt-1">
+                  SECURITY ACCESS TERMINAL
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <div>
+                  <div
+                    class="text-blue-700 text-sm font-bold mb-1 flex items-center"
+                  >
+                    <span>USERNAME</span>
+                  </div>
+                  <input
+                    type="text"
+                    name="username"
+                    class="w-full bg-white border-2 border-blue-400 text-blue-800 px-2 py-1 font-mono text-sm focus:border-blue-600 focus:outline-none"
+                    style="
+                      box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.1);
+                      font-family: 'Courier New', monospace;
+                    "
+                    placeholder="ENTER USERNAME"
+                  />
+                </div>
+
+                <div>
+                  <div
+                    class="text-blue-700 text-sm font-bold mb-1 flex items-center"
+                  >
+                    <span>PASSWORD</span>
+                  </div>
+                  <input
+                    type="password"
+                    name="password"
+                    class="w-full bg-white border-2 border-blue-400 text-blue-800 px-2 py-1 font-mono text-sm focus:border-blue-600 focus:outline-none"
+                    style="
+                      box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.1);
+                      font-family: 'Courier New', monospace;
+                    "
+                    placeholder="ENTER PASSWORD"
+                  />
+                </div>
+              </div>
+
+              <div class="flex justify-center mt-6 space-x-4">
+                <button
+                  class="bg-blue-600 text-white px-6 py-2 text-sm font-bold border-2 border-blue-800 shadow-lg hover:bg-blue-700 transition-colors"
+                  style="
+                    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3),
+                      inset -1px -1px 2px rgba(0, 0, 0, 0.2);
+                  "
+                  type="submit"
+                >
+                  [ENTER] LOGIN
+                </button>
+                <button
+                  type="button"
+                  id="clear_button"
+                  class="bg-gray-500 text-white px-4 py-2 text-sm font-bold border-2 border-gray-700 shadow-lg hover:bg-gray-600 transition-colors"
+                  style="
+                    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3),
+                      inset -1px -1px 2px rgba(0, 0, 0, 0.2);
+                  "
+                >
+                  [ESC] CLEAR
+                </button>
+              </div>
+
+              <div
+                class="mt-4 bg-yellow-100 border-2 border-yellow-400 p-2 text-center"
+                style="
+                  background: repeating-linear-gradient(
+                    45deg,
+                    #fef7cd,
+                    #fef7cd 10px,
+                    #fde68a 10px,
+                    #fde68a 20px
+                  );
+                "
+              >
+                <div class="text-red-700 text-xs font-bold">WARNING</div>
+                <div class="text-red-600 text-xs mt-1">
+                  AUTHORIZED PERSONNEL ONLY
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function clearForm() {
+        const usernameInput = document.querySelector('input[type="text"]');
+        const passwordInput = document.querySelector('input[type="password"]');
+
+        if (usernameInput) {
+          usernameInput.value = "";
+          usernameInput.focus();
+        }
+        if (passwordInput) {
+          passwordInput.value = "";
+        }
+      }
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" || event.keyCode === 27) {
+          event.preventDefault();
+          clearForm();
+        }
+      });
+
+      document.addEventListener("DOMContentLoaded", function () {
+        const clearButton = document.querySelector('button#clear_button');
+        if (clearButton) {
+          clearButton.addEventListener("click", function (event) {
+            event.preventDefault();
+            clearForm();
+          });
+        }
+      });
+
+      const form = document.querySelector('form');
+      if (form) {
+        document.addEventListener("submit", async (e) => {
+            e.preventDefault();
+
+            const formData = new FormData(form);
+            const jsonData = Object.fromEntries(formData.entries());
+
+            const response = await fetch('/login', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(jsonData)
+            });
+            const data = await response.json()
+
+            if (response.status != 200) {
+                alert(data.error);
+                return;
+            }
+
+            window.reload();
+        })
+      }
+    </script>
+  </body>
+</html>

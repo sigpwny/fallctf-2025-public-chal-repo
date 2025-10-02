@@ -1,0 +1,34 @@
+name: Champaign Problems 4
+author: Emma
+category: OSINT
+description: |-
+
+  Here's a throwback: can you identify where the video this image is from was filmed for?
+
+  Flag format\: fallctf{Building} (if the building name is more than one word, use spaces between each word)
+
+  Example\: fallctf{State Farm Center}
+
+  **author**: Emma
+value: 500
+type: dynamic
+tags: 
+  - easy
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{Digital Computing Laboratory}
+  - fallctf{Digital computing laboratory}
+  - fallctf{digital computing laboratory}
+  - fallctf{Digital Computer Laboratory}
+  - fallctf{Digital computer laboratory}
+  - fallctf{digital computer laboratory}
+  - fallctf{DCL}
+  - fallctf{Dcl}
+  - fallctf{dcl}
+files:
+  - Throwback.png
+hints:
+  - Around when this video was made, the building had a second installation, creating the catwalk-like architecture you might recognize today

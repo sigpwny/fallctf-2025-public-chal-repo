@@ -1,0 +1,31 @@
+name: Champaign Problems 3
+author: Emma
+category: OSINT
+description: |-
+
+  What might this unassuming looking building be?
+  
+  Flag format\: fallctf{Building} (if the building name is more than one word, use spaces between each word)
+
+  Example\: fallctf{State Farm Center}
+
+  **author**: Emma
+value: 500
+type: dynamic
+tags: 
+  - beginner
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{Meat and Egg Sales Room}
+  - fallctf{Meat and egg sales room}
+  - fallctf{meat and egg sales room}
+  - fallctf{Meat Science Laboratory}
+  - fallctf{Meat science laboratory}
+  - fallctf{meat science laboratory}
+files:
+  - Unassuming.png
+hints:
+  - If you want fresh eggs at a discount, this is the place to go!

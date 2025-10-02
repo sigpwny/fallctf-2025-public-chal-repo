@@ -1,0 +1,21 @@
+name: "Flag Safe 3"
+author: Juniper
+category: Rev
+description: |-
+  Flag Safe Inc (TM) tech support once again convinced me to upgrade, but I'm starting to think the Flag Safe Mk 3 (TM) still won't be flag safe enough.
+
+  **author**: Juniper
+value: 500
+type: dynamic
+tags:
+  - hard
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{w3lp_gu355_my_fl4gs_w111_n3v3r_b3_s4f3_h0w_unf0r7nat3}
+files:
+  - flag_safe
+hints:
+  - Try reversing each function individually, and seeing if you can apply each one in reverse.

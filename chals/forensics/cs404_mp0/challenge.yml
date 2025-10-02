@@ -1,0 +1,23 @@
+name: "CS404 MP0"
+author: Cygnus
+category: Forensics
+description: |-
+  
+  I skipped the first lecture last week. Do anyone know where is mp0?
+
+  [CS404 FA25 release](https://github.com/sigpwny/fa25_cs404_.release)
+  
+  **author**: Eritque Arcus
+value: 500
+type: dynamic
+tags: 
+  - easy
+extra:
+  initial: 500
+  decay: 150
+  minimum: 100
+flags:
+  - fallctf{where_1s_mY_MP0?}
+files:
+hints:
+  - what is deep down the iceberg of git?

@@ -1,0 +1,1 @@
+The calc function is a recursive Binomial algorithm, which has time complexity of O(n^2). We just need to identify that and recreate this binary with a O(n) Binomial algorithm to solve this chal.

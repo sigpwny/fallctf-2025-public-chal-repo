@@ -1,0 +1,21 @@
+name: "Flag Safe 2"
+author: Juniper
+category: Rev
+description: |-
+  The previous Flag Safe Inc (TM) Flag Safe Mk 1 (TM) was not flag safe enough, but when I called Flag Safe Inc (TM) tech support, they convinced me to buy a Flag Safe Mk 2 (TM), saying it's 10 times more flag safe. Surely this one is better.
+
+  **author**: Juniper
+value: 500
+type: dynamic
+tags:
+  - medium
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{73n_t1m3s_z3r0_1s_st111_n07_v3ry_g00d}
+files:
+  - flag_safe
+hints:
+  - That's a lot of functions that start with "str". Use `man string` if you want to read up on some of them or `man <function>` to see more details.

@@ -1,0 +1,10 @@
+name: Battelle
+author: SIGPwny
+category: Welcome
+description: |-
+  Come speak with Battelle representatives to learn about career opportunities and receive a special challenge flag!
+value: 300
+tags:
+  - easy
+flags:
+  - fallctf{it_can_be_done}

@@ -1,0 +1,22 @@
+name: I'm Blue 2
+author: Emma
+category: OSINT
+description: |-
+
+  I've got a place on the Bluesky account where I share all my favorite music! You should check it out for a flag!
+
+  Flag format\: fallctf{2-rest-of-flag}
+
+  **author**: Emma
+value: 500
+type: dynamic
+tags: 
+  - beginner
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{2-playing-musical-chairs}
+hints:
+  - Where on the page would someone create some kind of list of accounts or tags related to music?

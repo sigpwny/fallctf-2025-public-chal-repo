@@ -1,0 +1,18 @@
+name: Welcome to Fall CTF
+author: SIGPwny
+category: Welcome
+description: |-
+  Welcome to Fall CTF! Your goal is to hack as many challenges as you can and have fun doing it!
+
+  When you solve a challenge, you will get a piece of text, or "flag" that looks something like this\: `fallctf{2025_starstruck}`.
+
+  All flags will be wrapped in `fallctf{}`. Submit these flags on the CTF platform to earn points.
+
+  To get you started, try submitting the flag above!
+
+  **author**: SIGPwny
+value: 100
+tags:
+  - beginner
+flags:
+  - fallctf{2025_starstruck}

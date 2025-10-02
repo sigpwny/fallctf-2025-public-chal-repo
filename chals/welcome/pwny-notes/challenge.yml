@@ -1,0 +1,12 @@
+name: Pwny Notes
+author: SIGPwny
+category: Welcome
+description: |-
+  Need some help with the challenges? Check out our Fall CTF 2025 guide on [Pwny Notes](https://notes.sigpwny.com/guides/fallctf-2025/)!
+
+  **author**: SIGPwny
+value: 200
+tags:
+  - beginner
+flags:
+  - fallctf{read_the_docs}

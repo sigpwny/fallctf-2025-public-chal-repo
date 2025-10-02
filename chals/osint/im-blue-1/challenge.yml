@@ -1,0 +1,27 @@
+name: I'm Blue 1
+author: Emma
+category: OSINT
+description: |-
+
+  I started a new Bluesky account to celebrate this year's Fall CTF color. You can check it out [here!](https://bsky.app/profile/imbluedadadadadada.bsky.social)
+
+  I hid some flags around the page, so see what you can find!
+
+  Flag format\: fallctf{1-rest-of-flag}
+
+  Note: This challenge suite will have three flags on the bluesky itself and two on another account. When you need to find another account will be clear on each respective challenge description. If you have any questions about whether an account is run by us for this CTF, ask and we'll let you know.
+
+  **author**: Emma
+value: 500
+type: dynamic
+tags: 
+  - beginner
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{1-a-blue-sky-for-a-blue-man}
+hints:
+  - Look at some of the basic profile features. Are there any that might be hiding something?
+  - Are there any basic profile elements (username, profile picture, etc) that could hide a flag?

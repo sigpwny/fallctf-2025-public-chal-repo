@@ -1,0 +1,25 @@
+name: Schengen Shuffle II
+author: Safwan
+category: OSINT
+description: |-
+  Burger King hits different when you're in Europe. I had this awesome burger sometime on my trip, but I couldn't remember where it was located. Could you find its address for me? 
+
+  
+  Flag format\: fallctf{Street Number Street, Postal Code City, Country}
+  Exmaple: fallctf{1405 W Springfield Ave, 61801 Urbana, United States}
+
+
+  **author**: Safwan
+value: 500
+type: dynamic
+tags: 
+  - medium
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{133 Av. de la République, 52000 Chaumont, France}
+  - fallctf{133 Avenue de la République, 52000 Chaumont, France}
+files:
+  - burger.jpg

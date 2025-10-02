@@ -1,0 +1,17 @@
+name: Stardust Eater
+author: Richard
+category: Badge
+description: |-
+  I heard it was possible to get **10 million** stardust, but it's too hard. Maybe it's a skill issue?
+
+  **author**: Richard
+value: 500
+type: dynamic
+tags:
+  - hard
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{w1z4rd_0f_st4rdust}

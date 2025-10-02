@@ -1,0 +1,23 @@
+name: "SpecOps"
+author: Emma
+category: Forensics
+description: |-
+  
+  Help me find the flag in this audio interception! I can't make sense of it, maybe you can?
+  
+  **author**: Emma
+value: 500
+type: dynamic
+tags: 
+  - beginner
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{1_7h0u6h7_7h15_w45_54f3_4nd_50und}
+files:
+  - intercept.wav
+hints:
+  - It seems like the audio of the message isn't all that useful. Is there another way the information might be stored?
+  - Frequencies can be represented visually by spectrograms. How might we look at the spectrogram of the file?

@@ -1,0 +1,25 @@
+name: "Magic 101"
+author: Akhil
+category: Pwn
+description: |-
+  I wrote a program so secure, you'd have to be a magician to break it. Let's see if you have what it takes...
+
+  `nc chal.fallctf.com 6001`
+
+  **author**: Akhil
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+tags:
+  - beginner
+flags:
+  - fallctf{i_feel_the_magic_in_the_air}
+hints:
+  - What does the `gets()` function do?
+files:
+  - challenge.c
+  - challenge
+  - Makefile

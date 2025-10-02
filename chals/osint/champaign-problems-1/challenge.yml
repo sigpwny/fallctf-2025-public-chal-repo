@@ -1,0 +1,30 @@
+name: Champaign Problems 1
+author: Emma
+category: OSINT
+description: |-
+
+  Welcome to your complimentary UIUC campus tour, brought to you by your friends at SIGPwny! Unfortunately, we're a computer security club, so you'll need to identify the buildings yourself.
+
+  This is a special building in the hearts of those looking for some luck on exam day. Do you know what it is?
+  
+  Flag format\: fallctf{Building} (if the building name is more than one word, use spaces between each word)
+
+  Example\: fallctf{State Farm Center}
+
+  **author**: Emma
+value: 500
+type: dynamic
+tags: 
+  - beginner
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{Lincoln Hall}
+  - fallctf{Lincoln hall}
+  - fallctf{lincoln hall}
+files:
+  - Lucky.png
+hints:
+  - There's a president with a particularly polished nose in the entrance of this building

@@ -1,0 +1,21 @@
+name: "Discord Suite 1"
+author: Cameron
+category: Web
+description: |-
+  Join our Discord at https://sigpwny.com/discord, join the Fall CTF 2025 VC, and start the Discord activity `pwnybot-activities` to get the flag!
+
+  You can move around with arrow keys.
+
+  The flag for "Discord Suite 1" will start with `fallctf{1` and so on.
+
+  **author**: Cameron
+value: 500
+type: dynamic
+tags:
+  - easy
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{1_you_joined_discord!}

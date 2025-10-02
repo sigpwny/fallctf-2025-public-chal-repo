@@ -1,0 +1,21 @@
+name: Schengen Shuffle III
+author: Safwan
+category: OSINT
+description: |-
+  I remember riding the city metro and I think I left my phone somewhere at this station. Can you find this station for me?
+  
+  Flag format\: fallctf{Name of Metro Stop}
+
+  **author**: Safwan
+value: 500
+type: dynamic
+tags: 
+  - hard
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{Crescenzago}
+files:
+  - station.jpg

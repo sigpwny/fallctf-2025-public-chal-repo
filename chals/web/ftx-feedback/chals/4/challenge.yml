@@ -1,0 +1,27 @@
+name: "FTX Feedback 4"
+author: Jake
+category: Web
+description: |-
+  FTX's accounting department is very interested in the public's feedback (not really.) When you submit your feedback an admin will dutifully review your feedback.
+
+  I think if you confuse the admin by sending an `alert`, they might be convinced into embezzling some money for you. This time, the engineers have been hard at work and added a [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP)
+
+  **Tip**: All of the flags are prefixed with the corresponding challenge number (e.g., `fallctf{4_flag}`)
+
+  Check out our [Web Hacking II](https://sigpwny.com/meetings/general/2025-09-11/) meeting for some useful info!
+
+  https://ftx-feedback.chal.fallctf.com/revenge
+
+  **author**: Jake
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+tags:
+  - hard
+flags:
+  - fallctf{4_di5h_bes7_serv3d_c01d}
+files:
+  - ../../server.js

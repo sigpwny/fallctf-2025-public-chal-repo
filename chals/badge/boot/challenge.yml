@@ -1,0 +1,17 @@
+name: Boot Flag
+author: Richard
+category: Badge
+description: |-
+  Connect your Fall CTF 2025 badge to your computer!
+
+  **author**: Richard
+value: 500
+type: dynamic
+tags:
+  - easy
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{s1gpwny_m4k3s_h4rdwar3!}

@@ -1,0 +1,10 @@
+name: Resume Upload
+author: SIGPwny
+category: Welcome
+description: |-
+  Upload your resume to this [Google Form](https://forms.gle/GdLgFDbqGvHZ4zbGA) to receive a flag! Your resume will be shared with our sponsors for recruiting purposes.
+value: 250
+tags:
+  - beginner
+flags:
+  - fallctf{looking_for_work}

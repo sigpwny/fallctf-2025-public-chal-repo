@@ -1,0 +1,23 @@
+name: "Call the eXORcist"
+author: Emma
+category: Crypto
+description: |-
+  Oh no! I wasn't thinking when I XORed the flag and I don't know how to get it back! I wrote down what keys I used, but I forgot the order. Can you help me?
+  
+  **author**: Emma
+value: 500
+type: dynamic
+tags: 
+  - beginner
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{n3w_fl46_ju57_dr0pp3d}
+files:
+  - encrypted_flag.txt
+  - keys.txt
+hints:
+  - It looks like the flag has been XORed with 50 different strings. It doesn't seem like we can brute force the order easily.
+  - What is a property of XOR we can take advantage of to more easily solve this challenge?

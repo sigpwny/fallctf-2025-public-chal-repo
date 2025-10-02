@@ -1,0 +1,25 @@
+name: "Beyboard"
+author: Cygnus
+category: Forensics
+description: |-
+  
+  ᛒ⌨️ᛒ
+
+  *Note: OS will not keep input same key until it was hold for a few second. Don't count a key twice if there are few packets about it(the hold time can be only few ms).*
+  
+  **author**: Eritque Arcus
+value: 500
+type: dynamic
+tags: 
+  - easy
+extra:
+  initial: 500
+  decay: 150
+  minimum: 100
+flags:
+  - fallctf{oh_wireshark4ble}
+files:
+  - cap.pcap
+hints:
+  - How bluetooth transmit key info in ATT protocol?
+  - Check some firmware/driver keyboard definitions may help, like driver from adafruit https://github.com/adafruit/Adafruit_CircuitPython_HID

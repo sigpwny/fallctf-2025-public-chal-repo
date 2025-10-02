@@ -1,0 +1,21 @@
+name: megamind
+services:
+  megamind:
+    build: .
+    ports:
+      - "1337:1337"
+    command:
+      [
+        "socat",
+        "-d",
+        "-d",
+        "TCP-LISTEN:1337,fork,reuseaddr",
+        "EXEC:'python3 chal.py'",
+      ]
+    develop:
+      watch:
+        - action: sync
+          path: .
+          target: /chal
+volumes:
+  db-data:

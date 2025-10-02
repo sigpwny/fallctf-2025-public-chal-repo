@@ -1,0 +1,24 @@
+name: "WireShark intro"
+author: Cygnus
+category: Forensics
+description: |-
+  
+  WireShark?
+  
+  *Note: this challenge shared pcap with png*
+  
+  **author**: Eritque Arcus
+value: 500
+type: dynamic
+tags: 
+  - beginner
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{w1r3sh4rk_is_ez_huh}
+files:
+  - http.pcap
+hints:
+  - Can you follow the HTTP/TCP stream in WireShark?

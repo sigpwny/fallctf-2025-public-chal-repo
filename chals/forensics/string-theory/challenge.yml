@@ -1,0 +1,23 @@
+name: "String Theory"
+author: Emma
+category: Forensics
+description: |-
+  
+  Let's see if you can use string theory to find my flag. I have a compiled program, can you make any sense of its contents?
+  
+  **author**: Emma
+value: 500
+type: dynamic
+tags: 
+  - beginner
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{t00_l0n6_d1dn7_r34d}
+files:
+  - string_theory
+hints:
+  - A "string" is a group of multiple "characters" (single letters/numbers/symbols)
+  - What Linux command might help you look at the "strings" in a file?

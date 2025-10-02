@@ -1,0 +1,23 @@
+name: "Flag Generator"
+author: CBCicada
+category: Rev
+description: |-
+  If you run this binary, it will just give you the flag.
+  What do you mean it runs too slowly? Just run it on a more powerful CPU. Surely that will work, right?
+
+  **author**: CBCicada
+value: 500
+type: dynamic
+tags:
+  - medium
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{O(n^2)_a1g0_Is_P3aK_4NtI_1337C0DE}
+files:
+  - flag_generator
+hints:
+  - Try to open the file in any decompiler like Ghidra.
+  - This functions runs very slowly, can you find a way to speed it up?

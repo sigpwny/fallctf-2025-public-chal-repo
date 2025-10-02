@@ -1,0 +1,24 @@
+name: "Inspect Away 10"
+author: Cameron
+category: Web
+description: |-
+  This is a challenge suite containing 10 challenges. 
+  
+  The flag for "Inspect Away 1" will start with `fallctf{1` and so on.
+
+
+  https://inspect-away.chal.fallctf.com
+
+  **author**: Cameron
+value: 500
+type: dynamic
+tags:
+  - hard
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{10_ico_is_a_container_format}
+hints:
+  - Hmm, why did I bother to add a favicon for a challenge website.

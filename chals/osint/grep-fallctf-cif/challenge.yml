@@ -1,0 +1,21 @@
+name: "grep -R /cif fallctf"
+author: J_Squared
+category: OSINT
+description: |-
+  Put your crocs into sport mode and find the location of this physical flag somewhere in CIF.
+
+  **author**: J_Squared
+value: 500
+type: dynamic
+tags:
+  - easy
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{t0uch1ng_p0ac3a3_1s_h3aLthY}
+files:
+  - CIF.png
+hints:
+  - There are really only a few floors, and you know the room ends in a 9...

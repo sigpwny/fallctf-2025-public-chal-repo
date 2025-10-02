@@ -1,0 +1,26 @@
+name: "Discord Suite 3"
+author: Cameron
+category: Web
+description: |-
+  Join our Discord at https://sigpwny.com/discord, join the Fall CTF 2025 VC, and start the Discord activity `pwnybot-activities`.
+
+  You can move around with arrow keys.
+
+  The flag for "Discord Suite 1" will start with `fallctf{1` and so on.
+
+  **author**: Cameron
+value: 500
+type: dynamic
+tags:
+  - hard
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{3_game_hacking_is_hacking_too}
+hints:
+  - For challenges 2/3 this is primarily a web/game hacking challenge.
+  - You need to go to the flag icon on the map, but the walls are blocking you...
+  - You can solve this with the desktop Discord app, but you may find it easier with the browser version.
+  - Check this [guide](https://notes.sigpwny.com/guides/fallctf-2025/web#overriding-web-content) to modify the game source.

@@ -1,0 +1,28 @@
+name: "III. The Prestige"
+author: Akhil
+category: Pwn
+description: |-
+  "Now you're looking for the secret... but you won't find it, because of course you're not really looking. You don't really want to know. You want to be fooled. But you wouldn't clap yet. Because making something disappear isn't enough; you have to bring it back. That's why every magic trick has a third act, the hardest part, the part we call 'The Prestige'."
+
+  `nc chal.fallctf.com 6006`
+
+  **author**: Akhil
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+tags:
+  - extreme
+flags:
+  - fallctf{this_is_your_sign_to_watch_the_prestige}
+hints:
+  - The stack is no longer executable. Instead, the solve for this challenge relies on Return Oriented Programming (ROP).
+  - You probably want to leak a libc address, googling 'ret2plt' might be useful.
+files:
+  - challenge.c
+  - challenge
+  - Makefile
+  - libc-2.31.so
+  - Dockerfile

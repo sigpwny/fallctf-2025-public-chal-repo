@@ -1,0 +1,10 @@
+name: John Deere
+author: SIGPwny
+category: Welcome
+description: |-
+  Come speak with John Deere representatives to learn about career opportunities and receive a special challenge flag!
+value: 400
+tags:
+  - easy
+flags:
+  - fallctf{nothing_runs_like_a_deere}

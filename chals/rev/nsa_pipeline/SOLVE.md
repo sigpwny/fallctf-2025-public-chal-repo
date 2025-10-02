@@ -1,0 +1,1 @@
+Edit -> Theme -> Switch on the Ghidra home page.

@@ -1,0 +1,25 @@
+name: "oH mY wIfI!"
+author: Cygnus
+category: Forensics
+description: |-
+  
+  Why my internet status is in red?
+  
+  *Note: this challenge shared pcap with WireShark intro*
+  
+  **author**: Eritque Arcus
+value: 500
+type: dynamic
+tags: 
+  - easy
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{PNG_cl3ar3d}
+files:
+  - http.pcap
+hints:
+  - Any file transferred over HTTP?
+  - How to check and fix PNG file structure?

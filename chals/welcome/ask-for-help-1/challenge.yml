@@ -1,0 +1,12 @@
+name: Ask For Help 1
+author: SIGPwny
+category: Welcome
+description: |-
+  Join the SIGPwny [Discord server](https://discord.gg/cWcZ6a9) and find the #fall-2025-open-a-ticket channel!
+
+  This flag is found in the channel messages.
+value: 250
+tags:
+  - beginner
+flags:
+  - fallctf{i_found_the_discord_tickets_channel}

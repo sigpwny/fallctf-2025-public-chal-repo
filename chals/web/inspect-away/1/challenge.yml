@@ -1,0 +1,22 @@
+name: "Inspect Away 1"
+author: Cameron
+category: Web
+description: |-
+  This is a challenge suite containing 10 challenges. 
+  
+  The flag for "Inspect Away 1" will start with `fallctf{1` and so on.
+
+
+  https://inspect-away.chal.fallctf.com
+
+  **author**: Cameron
+value: 500
+type: dynamic
+tags:
+  - easy
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{1_your_first_step}

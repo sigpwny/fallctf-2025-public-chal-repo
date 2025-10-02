@@ -1,0 +1,22 @@
+name: "PyROP 0"
+author: Jake
+category: Pwn
+description: |-
+  We have a little stack-based virtual machine that gives you a few gadgets. The stack holds python objects including arrays, numbers, or characters. Can you figure out how to read `flag.txt`?
+
+  `nc chal.fallctf.com 6010`
+
+  **author**: Jake
+value: 500
+type: dynamic
+tags: 
+  - medium
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{st4cking_up_p0int5}
+hints:
+  - You'll need to push `flag.txt` onto the stack.
+  - The `read file` command consumes the filename from the stack.

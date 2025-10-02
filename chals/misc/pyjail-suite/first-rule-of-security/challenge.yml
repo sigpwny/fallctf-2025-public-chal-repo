@@ -1,0 +1,26 @@
+name: "First Rule of Security"
+author: Cameron
+category: Misc
+description: |-
+  I remember someone saying one of the functions I used wasn't safe... If only I could remember which one.
+
+  This is a challenge suite with the other "nth Rule of Security" challenges. I highly recommend solving them in order.
+
+
+  `nc chal.fallctf.com 8000`
+
+  **author**: Cameron
+value: 500
+type: dynamic
+tags:
+  - easy
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{there_are_a_lot_of_ways_to_do_the_same_thing}
+files:
+  - chal.py
+hints:
+  - Try to find another way to read a file without using `open` or `read`. 

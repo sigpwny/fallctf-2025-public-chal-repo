@@ -1,0 +1,29 @@
+name: "Mid Encryption"
+author: Jake
+category: Crypto
+description: |-
+  This encryption looks kinda mid ngl.
+
+  The provided `chal.py` was executed and printed:
+  ```
+  Encryption Key: [REDACTED]
+  Cipher: 9ab0d84d0068fde654b69270137dd537
+  ```
+  
+  Flag format: `fallctf{Encryption Key}` where `Encryption Key` is the `[REDACTED]` value above.
+
+  **author**: Jake
+value: 500
+type: dynamic
+tags: 
+  - hard
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{d354d1437c6c}
+files:
+  - chal.py
+hints:
+  - Why don't you just meet me in the middle?

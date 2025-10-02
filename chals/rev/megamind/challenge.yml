@@ -1,0 +1,26 @@
+name: "Megamind"
+author: Juniper
+category: Rev
+description: |-
+  Time to crack this flag bank.
+
+  On a totally unrelated note, have you ever played the board game Mastermind?
+
+  `nc chal.fallctf.com 5000`
+
+  **author**: Juniper
+value: 500
+type: dynamic
+tags:
+  - medium
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{I_h0p3_y0u_d1d_tH15_w17h_4_5Cr1pT_b3c4us3_th1s_1S_a_v3rY_l0nG_fl4g_aND_1t_w0u1d_t4k3_4_wh11e_t0_dO_by_h4nD_9283651094}
+files:
+  - chal.py
+hints:
+  - It looks like we get unlimited guesses. What's a simple way to extract one piece of the password at a time?
+  - This might take a while to do by hand, so I recommend writing a script.

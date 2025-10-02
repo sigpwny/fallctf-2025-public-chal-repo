@@ -1,0 +1,27 @@
+name: "Magic 102"
+author: Akhil
+category: Pwn
+description: |-
+  Maybe you are a magician after all. Let's see if you can handle something a bit more advanced...
+
+  `nc chal.fallctf.com 6002`
+
+  **author**: Akhil
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+tags:
+  - easy
+flags:
+  - fallctf{its_like_telekinesis_but_for_bits_in_memory}
+hints:
+  - Play around with the length of your input. How many characters do you need to modify `number`?
+  - Look at the stack visualization. How are the bytes for `number` ordered in memory?
+  - The pwntools function `p64()` might be useful.
+files:
+  - challenge.c
+  - challenge
+  - Makefile

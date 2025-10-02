@@ -1,0 +1,17 @@
+name: Checkout our Shirt!
+author: Minh
+category: Misc
+description: |-
+  You should really checkout the Fall CTF 2025 shirt!
+
+  **author**: Minh
+value: 500
+type: dynamic
+tags:
+  - easy
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{hack_on}

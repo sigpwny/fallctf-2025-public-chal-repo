@@ -1,0 +1,27 @@
+name: "Magic 103"
+author: Akhil
+category: Pwn
+description: |-
+  Do your magical powers let you call upon any function you want? This time, you'll need to do just that.
+
+  `nc chal.fallctf.com 6003`
+
+  **author**: Akhil
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+tags:
+  - easy
+flags:
+  - fallctf{wow_please_tell_me_how_you_did_that}
+hints:
+  - What is a return address? Can you overwrite it somehow? Read the PWN guides!
+  - You can find the address of the `print_flag` function using `gdb` or `objdump`.
+  - You can run `i addr print_flag` in `gdb` or `objdump -d challenge | grep "print_flag"`
+files:
+  - challenge.c
+  - challenge
+  - Makefile

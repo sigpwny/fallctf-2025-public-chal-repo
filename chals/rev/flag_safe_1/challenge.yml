@@ -1,0 +1,22 @@
+name: "Flag Safe 1"
+author: Juniper
+category: Rev
+description: |-
+  I recently bought this Flag Safe Mk 1 (TM) to keep my flag safe, but I don't quite trust Flag Safe Inc (TM) because they don't have a flag safety license. Can you test it out for me?
+
+  **author**: Juniper
+value: 500
+type: dynamic
+tags:
+  - medium
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{4s_f1ag_5af3_4s_4_m4st3r10ck}
+files:
+  - flag_safe
+hints:
+  - Try to open the file in any decompiler like Ghidra.
+  - It looks like the flag is being xored before being checked with some data. Can we reverse this process?

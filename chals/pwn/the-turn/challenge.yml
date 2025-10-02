@@ -1,0 +1,27 @@
+name: "II. The Turn"
+author: Akhil
+category: Pwn
+description: |-
+  "The second act is called 'The Turn'. The magician takes the ordinary something and makes it do something extraordinary."
+
+  `nc chal.fallctf.com 6005`
+
+  **author**: Akhil
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+tags:
+  - hard
+flags:
+  - fallctf{now_its_time_for_the_grand_finale}
+hints:
+  - Stack addresses may be randomized, but their relative positions are not (if you take two variables on the stack, they will always be a fixed distance apart).
+  - Can you leak a stack address somehow, and use it to calculate the address of an array on the stack?
+  - This has a format string vulnerability. Can you use that to get a leak?
+files:
+  - challenge.c
+  - challenge
+  - Makefile

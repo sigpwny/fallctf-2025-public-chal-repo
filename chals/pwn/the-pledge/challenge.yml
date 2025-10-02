@@ -1,0 +1,27 @@
+name: "I. The Pledge"
+author: Akhil
+category: Pwn
+description: |-
+  "Every great magic trick consists of three parts or acts. The first part is called 'The Pledge'. The magician shows you something ordinary: a deck of cards, a bird or a man. He shows you this object. Perhaps he asks you to inspect it to see if it is indeed real, unaltered, normal. But of course... it probably isn't."
+  
+  `nc chal.fallctf.com 6004`
+
+  **author**: Akhil
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+tags:
+  - medium
+flags:
+  - fallctf{christian_bale_would_be_so_proud}
+hints:
+  - The stack is executable! Since we don't give you the `print_flag` function, can you write your own code?
+  - Maybe some [shellcode](https://www.exploit-db.com/exploits/46907) will help you out.
+  - pwntools [asm()](https://docs.pwntools.com/en/stable/asm.html) function
+files:
+  - challenge.c
+  - challenge
+  - Makefile

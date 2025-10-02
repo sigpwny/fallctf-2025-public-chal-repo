@@ -1,0 +1,26 @@
+name: "pwntools"
+author: Akhil
+category: Pwn
+description: |-
+  Can you send the correct password? Use the pwntools and the starter script to connect to the challenge and send the right bytes!
+
+  `nc chal.fallctf.com 6000`
+
+  **author**: Akhil
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+tags:
+  - beginner
+flags:
+  - fallctf{now_use_this_for_the_other_pwn_chals}
+hints:
+  - if you want to send the string "\x01\x23\x45\x67" with pwntools, you can use `conn.sendline(b"\x01\x23\x45\x67")` (`conn.send()` also works if you don't want to append a newline character)
+files:
+  - challenge.c
+  - challenge
+  - Makefile
+  - starter.py

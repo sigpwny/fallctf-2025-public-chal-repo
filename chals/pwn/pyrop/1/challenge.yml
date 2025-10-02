@@ -1,0 +1,21 @@
+name: "PyROP 1"
+author: Jake
+category: Pwn
+description: |-
+  We have a little stack-based virtual machine that gives you a few gadgets. The stack holds python objects including arrays, numbers, or characters. Can you figure out how to read `flag.txt`?
+  
+  This time you'll probably want to automate your approach...
+
+  `nc chal.fallctf.com 6011`
+
+  **author**: Jake
+value: 500
+type: dynamic
+tags: 
+  - hard
+extra:
+  initial: 500
+  decay: 100
+  minimum: 100
+flags:
+  - fallctf{count1ng_to_charact3rs}
